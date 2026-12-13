@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+*.csv
+*.tsv
+!examples/demo_confounds.tsv
+*.nii
+*.nii.gz
+data/
+.env
